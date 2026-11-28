@@ -42,3 +42,12 @@ user-service:
   recommendation:
     #Значение для конфигурации минимального срока между запросами на рекомендацию
     delay-months: 6
+
+minio:
+  endpoint: http://localhost:19000
+  access-key: user
+  secret-key: password
+  bucket: uploads
+
+dice-bear:
+  url: https://api.dicebear.com
