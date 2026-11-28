@@ -45,5 +45,11 @@ public class UserController {
                 .status(HttpStatus.OK)
                 .body(userService.getUser(userId));
     }
-}
 
+    @GetMapping("/avatar/{userId}")
+    public ResponseEntity<byte[]> getUserAvatar(@PathVariable long userId){
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(userService.getAvatarByUserId(userId));
+    }
+}

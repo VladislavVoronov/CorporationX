@@ -31,7 +31,7 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.springframework.cloud:spring-cloud-starter-openfeign:4.0.2")
     annotationProcessor("org.springframework.boot:spring-boot-configuration-processor")
-//    implementation("org.springframework.boot:spring-boot-starter-security")
+
     /**
      * Database
      */
@@ -39,11 +39,13 @@ dependencies {
     implementation("redis.clients:jedis:4.3.2")
     runtimeOnly("org.postgresql:postgresql")
 
+
     /**
      * Amazon S3
      */
     implementation("com.amazonaws:aws-java-sdk-s3:1.12.464")
-
+    implementation(platform("software.amazon.awssdk:bom:2.29.26"))
+    implementation("software.amazon.awssdk:s3")
     /**
      * Utils & Logging
      */
